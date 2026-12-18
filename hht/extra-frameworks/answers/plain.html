@@ -11,8 +11,40 @@
       padding: 24px;
     }
     .dashboard {
-      max-width: 880px;
+      max-width: 1080px;
       margin: 0 auto;
+    }
+    .layout {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .sidebar {
+      width: 200px;
+      box-sizing: border-box;
+      flex-shrink: 0;
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 16px;
+    }
+    .sidebar a {
+      display: block;
+      padding: 8px 12px;
+      margin-bottom: 4px;
+      border-radius: 6px;
+      color: #374151;
+      text-decoration: none;
+    }
+    .sidebar a:last-child {
+      margin-bottom: 0;
+    }
+    .sidebar a.active {
+      background: #1f2937;
+      color: #ffffff;
+    }
+    .content {
+      flex: 1;
+      min-width: 0;
     }
     .site-header {
       background: #1f2937;
@@ -90,62 +122,73 @@
 </head>
 <body>
   <div class="dashboard">
-    <header class="site-header">
-      <h1>学生ポータル 管理ダッシュボード</h1>
-      <span>管理者用</span>
-    </header>
-    <div class="stats">
-      <div class="stat-card">
-        <p class="stat-label">在籍学生数</p>
-        <p class="stat-number">128人</p>
+    <div class="layout">
+      <nav class="sidebar">
+        <a href="#" class="active">ダッシュボード</a>
+        <a href="#">学生一覧</a>
+        <a href="#">課題</a>
+        <a href="#">お知らせ</a>
+        <a href="#">設定</a>
+      </nav>
+      <div class="content">
+        <header class="site-header">
+          <h1>学生ポータル 管理ダッシュボード</h1>
+          <span>管理者用</span>
+        </header>
+        <div class="stats">
+          <div class="stat-card">
+            <p class="stat-label">在籍学生数</p>
+            <p class="stat-number">128人</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-label">未提出の課題</p>
+            <p class="stat-number">12件</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-label">新しいお知らせ</p>
+            <p class="stat-number">3件</p>
+          </div>
+        </div>
+        <div class="panel">
+          <h2>学生一覧</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>氏名</th>
+                <th>学籍番号</th>
+                <th>出席率</th>
+                <th>状態</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>山田 太郎</td>
+                <td>S2026001</td>
+                <td>96%</td>
+                <td><span class="badge badge-ok">順調</span></td>
+              </tr>
+              <tr>
+                <td>佐藤 花</td>
+                <td>S2026002</td>
+                <td>82%</td>
+                <td><span class="badge badge-warn">注意</span></td>
+              </tr>
+              <tr>
+                <td>鈴木 一郎</td>
+                <td>S2026003</td>
+                <td>100%</td>
+                <td><span class="badge badge-ok">順調</span></td>
+              </tr>
+              <tr>
+                <td>高橋 美咲</td>
+                <td>S2026004</td>
+                <td>67%</td>
+                <td><span class="badge badge-danger">要確認</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
-      <div class="stat-card">
-        <p class="stat-label">未提出の課題</p>
-        <p class="stat-number">12件</p>
-      </div>
-      <div class="stat-card">
-        <p class="stat-label">新しいお知らせ</p>
-        <p class="stat-number">3件</p>
-      </div>
-    </div>
-    <div class="panel">
-      <h2>学生一覧</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>氏名</th>
-            <th>学籍番号</th>
-            <th>出席率</th>
-            <th>状態</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>山田 太郎</td>
-            <td>S2026001</td>
-            <td>96%</td>
-            <td><span class="badge badge-ok">順調</span></td>
-          </tr>
-          <tr>
-            <td>佐藤 花</td>
-            <td>S2026002</td>
-            <td>82%</td>
-            <td><span class="badge badge-warn">注意</span></td>
-          </tr>
-          <tr>
-            <td>鈴木 一郎</td>
-            <td>S2026003</td>
-            <td>100%</td>
-            <td><span class="badge badge-ok">順調</span></td>
-          </tr>
-          <tr>
-            <td>高橋 美咲</td>
-            <td>S2026004</td>
-            <td>67%</td>
-            <td><span class="badge badge-danger">要確認</span></td>
-          </tr>
-        </tbody>
-      </table>
     </div>
   </div>
 </body>

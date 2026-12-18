@@ -1,9 +1,12 @@
 # DAY 1 はじめての依頼メール
 
-[目次](../student-workbook.md) · [共通手順](./common.md#local-git-workflow) · [次の回：DAY 2](./day02.md)
+[目次](../student-workbook.md) · [補講：初期サンプル](./starter-sample.md) · [共通手順](./common.md#local-git-workflow) · [次の回：DAY 2](./day02.md)
 
 💾 **記録と提出：** [共通手順](common.md#local-git-workflow)に沿って、教材更新の前に必要な成果と証拠を保護します。  
 [PR提出](common.md#submission-policy)と、教材の破棄・Pullは別の操作です。
+
+**初めての人へ：** ファイルを書いてブラウザで見るのが初めてなら、先に[補講 初期サンプル](./starter-sample.md)で「書く→保存→変わる」の最小の一周を体験してから、このDAYを始めます。  
+補講は提出の対象ではありません。
 
 ### 📂 このDAYのフォルダーを開く
 
@@ -138,4 +141,4 @@ ToとCCはだれ？
 
 ---
 
-[目次](../student-workbook.md) · [共通手順](./common.md#local-git-workflow) · [次の回：DAY 2](./day02.md)
+[目次](../student-workbook.md) · [補講：初期サンプル](./starter-sample.md) · [共通手順](./common.md#local-git-workflow) · [次の回：DAY 2](./day02.md)

@@ -331,10 +331,10 @@
       "source": "day07/about.html",
       "mode": "page",
       "output": "assets/workbook/targets/day07.png",
-      "sha256": "8ac7bce3323123d434f38e5fc547ca6708702ed6b062f75c2358f750c1a51d1b",
+      "sha256": "b40d0e1411ec1fca9acfa4f1dff53d86c55395da0e6cc898d994c8e0993a3ceb",
       "size": [
         1100,
-        438
+        686
       ],
       "targets": [
         {
@@ -343,9 +343,9 @@
           "number": 1,
           "box": {
             "x": 0,
-            "y": 834.5625,
+            "y": 1112.359375,
             "width": 1100,
-            "height": 277.796875
+            "height": 526.546875
           }
         },
         {
@@ -354,7 +354,7 @@
           "number": 2,
           "box": {
             "x": 0,
-            "y": 1112.359375,
+            "y": 1638.90625,
             "width": 1100,
             "height": 107.1875
           }
@@ -807,7 +807,7 @@
     "day05/css/style.css": "dfecdf7f8b10d096e1999b7a7eff9d3e5acf1d9938d2445aaff875a8280307c1",
     "day06/menu.html": "16259fb2884b12639876d792c8085e45e4fd33e93f81908bb3301d76dec2f36a",
     "day06/css/style.css": "dfecdf7f8b10d096e1999b7a7eff9d3e5acf1d9938d2445aaff875a8280307c1",
-    "day07/about.html": "2fcd2bd4b2c1578517f6cff56e3949ad40cc67051b8244d1d9984d3861355531",
+    "day07/about.html": "0180fe33ac1ed8bb303b90ac7fca3903f97579644ddfb75b45753e82e2fb7780",
     "day07/css/style.css": "dfecdf7f8b10d096e1999b7a7eff9d3e5acf1d9938d2445aaff875a8280307c1",
     "day08/about.html": "397410b80a7dd8d1aae95da213d6e77a98d03a1d6791837df9f38fad334a78bf",
     "day08/css/style.css": "a2491e160a899d672d56a1041e2f1f2ca43968e6a954e1a34d831a570ee483a0",
@@ -852,6 +852,15 @@
         "pid": 236,
         "executable": "C:\\Users\\hgsk8\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1234\\chrome-headless-shell-win64\\chrome-headless-shell.exe",
         "startedAt": "2026-11-10T15:43:28.256Z"
+      },
+      "cleanup": "PASS"
+    },
+    {
+      "figure": "day07",
+      "process": {
+        "pid": 10435,
+        "executable": "/home/hatch/.cache/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-linux64/chrome-headless-shell",
+        "startedAt": "2026-12-20T13:30:15.779Z"
       },
       "cleanup": "PASS"
     }

@@ -182,7 +182,12 @@ class FormPracticeTest(unittest.TestCase):
                 directory = Path(temp) / day
                 shutil.copytree(ROOT / day, directory)
                 local = load_server(directory / "server.py")
-                self.assertEqual(local.SITE_DIR, directory)
+                # server.py defines SITE_DIR via Path.resolve(), which on
+                # Windows expands 8.3 short names in the temp path
+                # (e.g. RUNNER~1 -> runneradmin) while `directory` keeps
+                # the short form. Compare resolved paths, matching the
+                # normalization identity() in server.py already applies.
+                self.assertEqual(local.SITE_DIR, directory.resolve())
                 with local.make_server() as server:
                     thread = threading.Thread(target=server.serve_forever, daemon=True)
                     thread.start()

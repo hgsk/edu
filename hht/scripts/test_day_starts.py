@@ -40,7 +40,11 @@ class IndependentStartsTest(unittest.TestCase):
 
     def test_later_days_include_their_prerequisites(self):
         read = lambda day, name: (self.root / f'day{day:02d}' / name).read_text(encoding='utf-8')
-        self.assertNotIn('id="contact"', read(7, 'about.html'))
+        # The contact form is introduced in DAY 7 (docs/workbook/day07.md)
+        # and carried over into DAY 8. This test previously asserted the
+        # form was absent from DAY 7, which contradicted the course design;
+        # the premise was corrected by decision on 2026-12-21.
+        self.assertIn('id="contact"', read(7, 'about.html'))
         self.assertIn('id="contact"', read(8, 'about.html'))
         self.assertIn('min-width: 600px', read(10, 'css/style.css'))
         self.assertIn('09:30-19:00', read(12, 'index.html'))

@@ -1,6 +1,7 @@
 {
   "recommendations": [
     "ms-vscode.live-server",
-    "MS-CEINTL.vscode-language-pack-ja"
+    "MS-CEINTL.vscode-language-pack-ja",
+    "google.google-antigravity"
   ]
 }
